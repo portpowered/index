@@ -67,6 +67,7 @@ Connect AI such as Claude, Muse and ChatGPT directly to device providers such as
 | [openapi-linter](https://github.com/portpowered/openapi-linter) | OpenAPI linting with YAML rule packs and Go check APIs. |
 | [markdown-linter](https://github.com/portpowered/markdown-linter) | Configurable Markdown linting with rule packs and a Go extension API. |
 | [api-docs-website-github-action](https://github.com/portpowered/api-docs-website-github-action) | GitHub Action that turns an OpenAPI or AsyncAPI document into a static site. |
+| [portos-ui-rust](https://github.com/portpowered/portos-ui-rust) | The Port OS design tokens as a dependency-free Rust crate: colors, the Manrope type scale, spacing, radii, borders, shadows and breakpoints, plus the same values as CSS custom properties. |
 | [cask](https://github.com/portpowered/cask) | Homebrew casks. |
 
 ## Contributing

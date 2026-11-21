@@ -63,6 +63,7 @@
         { "name": "openapi-linter", "repo": "portpowered/openapi-linter", "description": "OpenAPI linting with YAML rule packs and Go check APIs." },
         { "name": "markdown-linter", "repo": "portpowered/markdown-linter", "description": "Configurable Markdown linting with rule packs and a Go extension API." },
         { "name": "api-docs-website-github-action", "repo": "portpowered/api-docs-website-github-action", "description": "GitHub Action that turns an OpenAPI or AsyncAPI document into a static site." },
+        { "name": "portos-ui-rust", "repo": "portpowered/portos-ui-rust", "description": "The Port OS design tokens as a dependency-free Rust crate: colors, the Manrope type scale, spacing, radii, borders, shadows and breakpoints, plus the same values as CSS custom properties." },
         { "name": "cask", "repo": "portpowered/cask", "description": "Homebrew casks." }
       ]
     }
