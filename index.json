@@ -9,9 +9,10 @@
         { "name": "portos", "repo": "portpowered/portos", "description": "The Port OS home repository: what Port OS is and how to get started. Star it to follow the project." },
         { "name": "port-os-smart-home-cloud-mcp", "repo": "portpowered/port-os-smart-home-cloud-mcp", "description": "What the Port OS smart home cloud MCP server does, which AI clients it works with, and one page per device provider such as Roborock MCP and Philips Hue MCP." },
         { "name": "portos-cli", "repo": "portpowered/portos-cli", "description": "The port command line interface: list and control your devices, take snapshots, record clips with sound, and sign in with a device code from machines without a browser. Release binaries for Linux, macOS and Windows." },
+        { "name": "support", "repo": "portpowered/support", "description": "Report a problem with Port OS. Agents are welcome to file issues too." },
         { "name": "Website", "url": "https://portoperatingsystem.com", "description": "Connect your devices and AI clients." },
         { "name": "Documentation", "url": "https://portoperatingsystem.com/docs/", "description": "Guides, concepts and the capability reference." },
-        { "name": "External resources", "url": "https://portoperatingsystem.com/docs/reference/external-resources/", "description": "Libraries, repositories, packages, skills and endpoints built against Port OS." },
+        { "name": "Resources", "url": "https://portoperatingsystem.com/docs/resources/", "description": "Every public Port OS repository, app, library, package, schema and agent skill." },
         { "name": "HTTP API reference", "url": "https://portoperatingsystem.com/api/", "description": "Every Port OS REST operation, with examples." },
         { "name": "MCP server", "url": "https://api.portoperatingsystem.com/mcp", "description": "Streamable HTTP MCP endpoint for AI clients (OAuth sign-in required)." },
         { "name": "llms.txt", "url": "https://portoperatingsystem.com/llms.txt", "description": "Machine-readable entry point for agents." }
@@ -34,8 +35,10 @@
       ]
     },
     {
-      "title": "Device integration libraries",
+      "title": "Libraries",
       "items": [
+        { "name": "portos-rs", "repo": "portpowered/portos-rs", "description": "Shared Rust client crates for Port OS: types, OAuth sign-in and the device gateway." },
+        { "name": "portos-ui-rust", "repo": "portpowered/portos-ui-rust", "description": "The Port OS design tokens as a dependency-free Rust crate: colors, the Manrope type scale, spacing, radii, borders, shadows and breakpoints, plus the same values as CSS custom properties." },
         { "name": "go-alexa", "repo": "portpowered/go-alexa", "description": "Unofficial Go wrapper for Alexa APIs." },
         { "name": "go-august-lock", "repo": "portpowered/go-august-lock", "description": "Go client for the unofficial August and Yale lock APIs." },
         { "name": "go-google-nest-sdm", "repo": "portpowered/go-google-nest-sdm", "description": "Go client for Google Nest Smart Device Management." },
@@ -46,25 +49,16 @@
         { "name": "go-sonos", "repo": "portpowered/go-sonos", "description": "Go client for Sonos APIs." },
         { "name": "go-tile", "repo": "portpowered/go-tile", "description": "Go client for the unofficial Tile API." },
         { "name": "go-tplink", "repo": "portpowered/go-tplink", "description": "Go library for TP-Link cloud APIs." },
-        { "name": "go-tuya", "repo": "portpowered/go-tuya", "description": "Go library for Tuya devices." },
-        { "name": "go-third-party-template", "repo": "portpowered/go-third-party-template", "description": "Template for new Go wrappers of third-party APIs." }
+        { "name": "go-tuya", "repo": "portpowered/go-tuya", "description": "Go library for Tuya devices." }
       ]
     },
     {
-      "title": "Device apps",
+      "title": "Apps",
       "items": [
+        { "name": "portos-desktop", "repo": "portpowered/portos-desktop", "description": "Port OS Desktop: one `portos` program for Windows, macOS and Linux that shares your computer and the devices on your network with Port OS and your AI, and runs a local MCP server. Setup: https://portoperatingsystem.com/docs/guides/devices/how-to-set-up-port-os-desktop/" },
+        { "name": "portos-echo", "repo": "portpowered/portos-echo", "description": "ChatGPT on an Amazon Echo Show 8 (2nd gen) in place of Alexa, with your smart home through Port OS. Guide: https://portoperatingsystem.com/blog/how-to-put-chatgpt-on-an-echo-show/" },
         { "name": "portos-android-tv", "repo": "portpowered/portos-android-tv", "description": "The Port OS app for Android TV and Google TV: install it and the TV becomes a Port OS device that AI can play media on, control and read." },
-        { "name": "Android TV APK", "url": "https://github.com/portpowered/portos-android-tv/releases/latest/download/portos-android-tv.apk", "description": "The newest signed APK from the latest release. Setup: https://portoperatingsystem.com/docs/user-guides/android-tv/" }
-      ]
-    },
-    {
-      "title": "Developer tooling",
-      "items": [
-        { "name": "openapi-linter", "repo": "portpowered/openapi-linter", "description": "OpenAPI linting with YAML rule packs and Go check APIs." },
-        { "name": "markdown-linter", "repo": "portpowered/markdown-linter", "description": "Configurable Markdown linting with rule packs and a Go extension API." },
-        { "name": "api-docs-website-github-action", "repo": "portpowered/api-docs-website-github-action", "description": "GitHub Action that turns an OpenAPI or AsyncAPI document into a static site." },
-        { "name": "portos-ui-rust", "repo": "portpowered/portos-ui-rust", "description": "The Port OS design tokens as a dependency-free Rust crate: colors, the Manrope type scale, spacing, radii, borders, shadows and breakpoints, plus the same values as CSS custom properties." },
-        { "name": "cask", "repo": "portpowered/cask", "description": "Homebrew casks." }
+        { "name": "Android TV APK", "url": "https://github.com/portpowered/portos-android-tv/releases/latest/download/portos-android-tv.apk", "description": "The newest signed APK from the latest release. Setup: https://portoperatingsystem.com/docs/guides/devices/how-to-connect-android-tv/" }
       ]
     }
   ]

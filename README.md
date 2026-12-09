@@ -13,9 +13,10 @@ Connect AI such as Claude, Muse and ChatGPT directly to device providers such as
 | [portos](https://github.com/portpowered/portos) | The Port OS home repository: what Port OS is and how to get started. Star it to follow the project. |
 | [port-os-smart-home-cloud-mcp](https://github.com/portpowered/port-os-smart-home-cloud-mcp) | What the Port OS smart home cloud MCP server does, which AI clients it works with, and one page per device provider such as Roborock MCP and Philips Hue MCP. |
 | [portos-cli](https://github.com/portpowered/portos-cli) | The port command line interface: list and control your devices, take snapshots, record clips with sound, and sign in with a device code from machines without a browser. Release binaries for Linux, macOS and Windows. |
+| [support](https://github.com/portpowered/support) | Report a problem with Port OS. Agents are welcome to file issues too. |
 | [Website](https://portoperatingsystem.com) | Connect your devices and AI clients. |
 | [Documentation](https://portoperatingsystem.com/docs/) | Guides, concepts and the capability reference. |
-| [External resources](https://portoperatingsystem.com/docs/reference/external-resources/) | Libraries, repositories, packages, skills and endpoints built against Port OS. |
+| [Resources](https://portoperatingsystem.com/docs/resources/) | Every public Port OS repository, app, library, package, schema and agent skill. |
 | [HTTP API reference](https://portoperatingsystem.com/api/) | Every Port OS REST operation, with examples. |
 | [MCP server](https://api.portoperatingsystem.com/mcp) | Streamable HTTP MCP endpoint for AI clients (OAuth sign-in required). |
 | [llms.txt](https://portoperatingsystem.com/llms.txt) | Machine-readable entry point for agents. |
@@ -36,10 +37,12 @@ Connect AI such as Claude, Muse and ChatGPT directly to device providers such as
 | [@portpowered/reference-data](https://www.npmjs.com/package/@portpowered/reference-data) | The reference data as an npm package (`npm i @portpowered/reference-data@next`). |
 | [github.com/portpowered/portos-reference-data](https://pkg.go.dev/github.com/portpowered/portos-reference-data) | The same reference data as a Go module. |
 
-## Device integration libraries
+## Libraries
 
 | Name | Description |
 | --- | --- |
+| [portos-rs](https://github.com/portpowered/portos-rs) | Shared Rust client crates for Port OS: types, OAuth sign-in and the device gateway. |
+| [portos-ui-rust](https://github.com/portpowered/portos-ui-rust) | The Port OS design tokens as a dependency-free Rust crate: colors, the Manrope type scale, spacing, radii, borders, shadows and breakpoints, plus the same values as CSS custom properties. |
 | [go-alexa](https://github.com/portpowered/go-alexa) | Unofficial Go wrapper for Alexa APIs. |
 | [go-august-lock](https://github.com/portpowered/go-august-lock) | Go client for the unofficial August and Yale lock APIs. |
 | [go-google-nest-sdm](https://github.com/portpowered/go-google-nest-sdm) | Go client for Google Nest Smart Device Management. |
@@ -51,24 +54,15 @@ Connect AI such as Claude, Muse and ChatGPT directly to device providers such as
 | [go-tile](https://github.com/portpowered/go-tile) | Go client for the unofficial Tile API. |
 | [go-tplink](https://github.com/portpowered/go-tplink) | Go library for TP-Link cloud APIs. |
 | [go-tuya](https://github.com/portpowered/go-tuya) | Go library for Tuya devices. |
-| [go-third-party-template](https://github.com/portpowered/go-third-party-template) | Template for new Go wrappers of third-party APIs. |
 
-## Device apps
+## Apps
 
 | Name | Description |
 | --- | --- |
+| [portos-desktop](https://github.com/portpowered/portos-desktop) | Port OS Desktop: one `portos` program for Windows, macOS and Linux that shares your computer and the devices on your network with Port OS and your AI, and runs a local MCP server. Setup: https://portoperatingsystem.com/docs/guides/devices/how-to-set-up-port-os-desktop/ |
+| [portos-echo](https://github.com/portpowered/portos-echo) | ChatGPT on an Amazon Echo Show 8 (2nd gen) in place of Alexa, with your smart home through Port OS. Guide: https://portoperatingsystem.com/blog/how-to-put-chatgpt-on-an-echo-show/ |
 | [portos-android-tv](https://github.com/portpowered/portos-android-tv) | The Port OS app for Android TV and Google TV: install it and the TV becomes a Port OS device that AI can play media on, control and read. |
-| [Android TV APK](https://github.com/portpowered/portos-android-tv/releases/latest/download/portos-android-tv.apk) | The newest signed APK from the latest release. Setup: https://portoperatingsystem.com/docs/user-guides/android-tv/ |
-
-## Developer tooling
-
-| Name | Description |
-| --- | --- |
-| [openapi-linter](https://github.com/portpowered/openapi-linter) | OpenAPI linting with YAML rule packs and Go check APIs. |
-| [markdown-linter](https://github.com/portpowered/markdown-linter) | Configurable Markdown linting with rule packs and a Go extension API. |
-| [api-docs-website-github-action](https://github.com/portpowered/api-docs-website-github-action) | GitHub Action that turns an OpenAPI or AsyncAPI document into a static site. |
-| [portos-ui-rust](https://github.com/portpowered/portos-ui-rust) | The Port OS design tokens as a dependency-free Rust crate: colors, the Manrope type scale, spacing, radii, borders, shadows and breakpoints, plus the same values as CSS custom properties. |
-| [cask](https://github.com/portpowered/cask) | Homebrew casks. |
+| [Android TV APK](https://github.com/portpowered/portos-android-tv/releases/latest/download/portos-android-tv.apk) | The newest signed APK from the latest release. Setup: https://portoperatingsystem.com/docs/guides/devices/how-to-connect-android-tv/ |
 
 ## Contributing
 
