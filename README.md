@@ -25,11 +25,13 @@ Connect AI such as Claude, Muse and ChatGPT directly to device providers such as
 
 | Name | Description |
 | --- | --- |
-| [SDK guide](https://portoperatingsystem.com/docs/sdks/) | Install an SDK, sign in with a token and make your first calls in Go, TypeScript, Python or Rust. |
+| [SDK guide](https://portoperatingsystem.com/docs/sdks/) | Install an SDK, authenticate (token, refresh, PKCE, device code, DPoP), configure retries and test your integration in Go, TypeScript, Python, Rust, Swift or Kotlin. |
 | [portos-go](https://github.com/portpowered/portos-go) | The official Go SDK (`go get github.com/portpowered/portos-go`). |
 | [portos-js](https://github.com/portpowered/portos-js) | The official TypeScript and JavaScript SDK (`npm install @portpowered/portos`). |
 | [portos-python](https://github.com/portpowered/portos-python) | The official Python SDK (`pip install portos`). |
 | [portos (Rust)](https://github.com/portpowered/portos-rs/tree/main/crates/portos) | The official Rust SDK, published to crates.io as `portos` (`cargo add portos`). |
+| [portos-swift](https://github.com/portpowered/portos-swift) | The official Swift SDK for iOS, macOS and Linux (Swift Package Manager, product `PortOS`). |
+| [portos-kotlin](https://github.com/portpowered/portos-kotlin) | The official Kotlin SDK for Android and the JVM (JitPack `com.github.portpowered:portos-kotlin`; Maven Central coming). |
 | [portos-sdkgen](https://github.com/portpowered/portos-sdkgen) | The generator that builds every SDK from the published reference data. |
 | [CLI guide](https://portoperatingsystem.com/docs/cli/) | Install the port CLI from npm, sign in, print a token for scripts with `port auth token`, and every command. |
 | [@portpowered/cli](https://www.npmjs.com/package/@portpowered/cli) | The CLI on npm (`npx @portpowered/cli` or `npm install -g @portpowered/cli`). |
