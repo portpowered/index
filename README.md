@@ -12,7 +12,7 @@ Connect AI such as Claude, Muse and ChatGPT directly to device providers such as
 | --- | --- |
 | [portos](https://github.com/portpowered/portos) | The Port OS home repository: what Port OS is and how to get started. Star it to follow the project. |
 | [port-os-smart-home-cloud-mcp](https://github.com/portpowered/port-os-smart-home-cloud-mcp) | What the Port OS smart home cloud MCP server does, which AI clients it works with, and one page per device provider such as Roborock MCP and Philips Hue MCP. |
-| [portos-cli](https://github.com/portpowered/portos-cli) | The port command line interface: list and control your devices, take snapshots, record clips with sound, and sign in with a device code from machines without a browser. Release binaries for Linux, macOS and Windows. |
+| [portos-cli](https://github.com/portpowered/portos-cli) | The port command line interface: list and control your devices, take snapshots, record clips with sound, and sign in with a device code from machines without a browser. Run it with `npx @portpowered/cli`, or use the release binaries for Linux, macOS and Windows. |
 | [support](https://github.com/portpowered/support) | Report a problem with Port OS. Agents are welcome to file issues too. |
 | [Website](https://portoperatingsystem.com) | Connect your devices and AI clients. |
 | [Documentation](https://portoperatingsystem.com/docs/) | Guides, concepts and the capability reference. |
@@ -20,6 +20,19 @@ Connect AI such as Claude, Muse and ChatGPT directly to device providers such as
 | [HTTP API reference](https://portoperatingsystem.com/api/) | Every Port OS REST operation, with examples. |
 | [MCP server](https://api.portoperatingsystem.com/mcp) | Streamable HTTP MCP endpoint for AI clients (OAuth sign-in required). |
 | [llms.txt](https://portoperatingsystem.com/llms.txt) | Machine-readable entry point for agents. |
+
+## SDKs and CLI
+
+| Name | Description |
+| --- | --- |
+| [SDK guide](https://portoperatingsystem.com/docs/sdks/) | Install an SDK, sign in with a token and make your first calls in Go, TypeScript, Python or Rust. |
+| [portos-go](https://github.com/portpowered/portos-go) | The official Go SDK (`go get github.com/portpowered/portos-go`). |
+| [portos-js](https://github.com/portpowered/portos-js) | The official TypeScript and JavaScript SDK (`npm install @portpowered/portos`). |
+| [portos-python](https://github.com/portpowered/portos-python) | The official Python SDK (`pip install portos`). |
+| [portos (Rust)](https://github.com/portpowered/portos-rs/tree/main/crates/portos) | The official Rust SDK, published to crates.io as `portos` (`cargo add portos`). |
+| [portos-sdkgen](https://github.com/portpowered/portos-sdkgen) | The generator that builds every SDK from the published reference data. |
+| [CLI guide](https://portoperatingsystem.com/docs/cli/) | Install the port CLI from npm, sign in, print a token for scripts with `port auth token`, and every command. |
+| [@portpowered/cli](https://www.npmjs.com/package/@portpowered/cli) | The CLI on npm (`npx @portpowered/cli` or `npm install -g @portpowered/cli`). |
 
 ## Plugins and skills
 
