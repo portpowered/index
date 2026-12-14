@@ -21,11 +21,13 @@
     {
       "title": "SDKs and CLI",
       "items": [
-        { "name": "SDK guide", "url": "https://portoperatingsystem.com/docs/sdks/", "description": "Install an SDK, sign in with a token and make your first calls in Go, TypeScript, Python or Rust." },
+        { "name": "SDK guide", "url": "https://portoperatingsystem.com/docs/sdks/", "description": "Install an SDK, authenticate (token, refresh, PKCE, device code, DPoP), configure retries and test your integration in Go, TypeScript, Python, Rust, Swift or Kotlin." },
         { "name": "portos-go", "repo": "portpowered/portos-go", "description": "The official Go SDK (`go get github.com/portpowered/portos-go`)." },
         { "name": "portos-js", "repo": "portpowered/portos-js", "description": "The official TypeScript and JavaScript SDK (`npm install @portpowered/portos`)." },
         { "name": "portos-python", "repo": "portpowered/portos-python", "description": "The official Python SDK (`pip install portos`)." },
         { "name": "portos (Rust)", "url": "https://github.com/portpowered/portos-rs/tree/main/crates/portos", "description": "The official Rust SDK, published to crates.io as `portos` (`cargo add portos`)." },
+        { "name": "portos-swift", "repo": "portpowered/portos-swift", "description": "The official Swift SDK for iOS, macOS and Linux (Swift Package Manager, product `PortOS`)." },
+        { "name": "portos-kotlin", "repo": "portpowered/portos-kotlin", "description": "The official Kotlin SDK for Android and the JVM (JitPack `com.github.portpowered:portos-kotlin`; Maven Central coming)." },
         { "name": "portos-sdkgen", "repo": "portpowered/portos-sdkgen", "description": "The generator that builds every SDK from the published reference data." },
         { "name": "CLI guide", "url": "https://portoperatingsystem.com/docs/cli/", "description": "Install the port CLI from npm, sign in, print a token for scripts with `port auth token`, and every command." },
         { "name": "@portpowered/cli", "url": "https://www.npmjs.com/package/@portpowered/cli", "description": "The CLI on npm (`npx @portpowered/cli` or `npm install -g @portpowered/cli`)." }
