@@ -8,7 +8,7 @@
       "items": [
         { "name": "portos", "repo": "portpowered/portos", "description": "The Port OS home repository: what Port OS is and how to get started. Star it to follow the project." },
         { "name": "port-os-smart-home-cloud-mcp", "repo": "portpowered/port-os-smart-home-cloud-mcp", "description": "What the Port OS smart home cloud MCP server does, which AI clients it works with, and one page per device provider such as Roborock MCP and Philips Hue MCP." },
-        { "name": "portos-cli", "repo": "portpowered/portos-cli", "description": "The port command line interface: list and control your devices, take snapshots, record clips with sound, and sign in with a device code from machines without a browser. Release binaries for Linux, macOS and Windows." },
+        { "name": "portos-cli", "repo": "portpowered/portos-cli", "description": "The port command line interface: list and control your devices, take snapshots, record clips with sound, and sign in with a device code from machines without a browser. Run it with `npx @portpowered/cli`, or use the release binaries for Linux, macOS and Windows." },
         { "name": "support", "repo": "portpowered/support", "description": "Report a problem with Port OS. Agents are welcome to file issues too." },
         { "name": "Website", "url": "https://portoperatingsystem.com", "description": "Connect your devices and AI clients." },
         { "name": "Documentation", "url": "https://portoperatingsystem.com/docs/", "description": "Guides, concepts and the capability reference." },
@@ -16,6 +16,19 @@
         { "name": "HTTP API reference", "url": "https://portoperatingsystem.com/api/", "description": "Every Port OS REST operation, with examples." },
         { "name": "MCP server", "url": "https://api.portoperatingsystem.com/mcp", "description": "Streamable HTTP MCP endpoint for AI clients (OAuth sign-in required)." },
         { "name": "llms.txt", "url": "https://portoperatingsystem.com/llms.txt", "description": "Machine-readable entry point for agents." }
+      ]
+    },
+    {
+      "title": "SDKs and CLI",
+      "items": [
+        { "name": "SDK guide", "url": "https://portoperatingsystem.com/docs/sdks/", "description": "Install an SDK, sign in with a token and make your first calls in Go, TypeScript, Python or Rust." },
+        { "name": "portos-go", "repo": "portpowered/portos-go", "description": "The official Go SDK (`go get github.com/portpowered/portos-go`)." },
+        { "name": "portos-js", "repo": "portpowered/portos-js", "description": "The official TypeScript and JavaScript SDK (`npm install @portpowered/portos`)." },
+        { "name": "portos-python", "repo": "portpowered/portos-python", "description": "The official Python SDK (`pip install portos`)." },
+        { "name": "portos (Rust)", "url": "https://github.com/portpowered/portos-rs/tree/main/crates/portos", "description": "The official Rust SDK, published to crates.io as `portos` (`cargo add portos`)." },
+        { "name": "portos-sdkgen", "repo": "portpowered/portos-sdkgen", "description": "The generator that builds every SDK from the published reference data." },
+        { "name": "CLI guide", "url": "https://portoperatingsystem.com/docs/cli/", "description": "Install the port CLI from npm, sign in, print a token for scripts with `port auth token`, and every command." },
+        { "name": "@portpowered/cli", "url": "https://www.npmjs.com/package/@portpowered/cli", "description": "The CLI on npm (`npx @portpowered/cli` or `npm install -g @portpowered/cli`)." }
       ]
     },
     {
